@@ -9,7 +9,7 @@ Nền tảng học trực tuyến được xây dựng bằng Django REST Framew
 - **Backend**: Django REST Framework
 - **Database**: PostgreSQL
 - **Authentication**: JWT Token
-- **File Storage**: Local storage (có thể mở rộng cloud storage)
+- **File Storage**: Local storage
 
 ### Chức năng chính
 
